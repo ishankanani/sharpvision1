@@ -215,4 +215,5 @@ stat cards lift on hover, and buttons have press feedback. All motion is pure CS
 tiny IntersectionObserver helpers (no animation library), and it fully respects
 `prefers-reduced-motion` for accessibility.
 #   s h a r p v i s i o n  
+ #   s h a r p v i s i o n 1  
  
